@@ -8,7 +8,7 @@ J'ai également réalisé avec [Figma](https://www.figma.com/) une première éb
 
 **Documentation**
 
-* [Home](https://github.com/Abdel-Kader59/Learn-Home/wiki) ([organisation application](https://github.com/Abdel-Kader59/Learn-Home/wiki#organisation-application) | [stack technique] (https://github.com/Abdel-Kader59/Learn-Home/wiki#stack-technique))
+* [Home](https://github.com/Abdel-Kader59/Learn-Home/wiki) ([organisation application](https://github.com/Abdel-Kader59/Learn-Home/wiki#organisation-application) | [stack technique](https://github.com/Abdel-Kader59/Learn-Home/wiki#stack technique))
 * Pages de l'application : [Connection](https://github.com/Abdel-Kader59/Learn-Home/wiki/Page-de-connection) |[Tableau de bord](https://github.com/Abdel-Kader59/Learn-Home/wiki/tableau-de-bord) | [Tâches]
 (https://github.com/Abdel-Kader59/Learn-Home/wiki/tableau-de-bord)| [Chat]
 (https://github.com/Abdel-Kader59/Learn-Home/wiki/tableau-de-bord) | [Calendrier]
