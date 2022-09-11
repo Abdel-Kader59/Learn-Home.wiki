@@ -24,7 +24,7 @@ J'ai également réalisé avec [Figma](https://www.figma.com/) une première éb
 
 L'application se compose pour l'instant d'une [Page de connection](https://github.com/GoulvenC/GoulvenClech_10_02082021/wiki/Page-de-connection) menant à un [tableau de bord](https://github.com/Abdel-Kader59/Learn-Home/wiki/tableau-de-bord). Une sidebar permet ensuite de naviguer entre le tableau de bord, un [calendrier](https://github.com/Abdel-Kader59/Learn-Home/wiki/tableau-de-bord), la [La liste des tâches](https://github.com/Abdel-Kader59/Learn-Home/wiki/tableau-de-bord) et le [messagerie instantanée](https://github.com/Abdel-Kader59/Learn-Home/wiki/tableau-de-bord) (chat). Deux types d'utilisateurs sont possibles, enseignants ou apprenants, les utilisateurs non enregistrés n'ont pas accès à l'application au delà de la page de connection.
 
-# Stack technique
+# stack technique
 
 Une première proposition de stack, à discuter avec le client en fonction du budget et des exigences en termes de fiabilité / disponibilité.
 
