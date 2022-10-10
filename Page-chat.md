@@ -68,4 +68,5 @@ Quand clique sur la poubelle à droite de son nom et que je confirme
 Alors je suis de retour sur la page chat, le contact et la conversation disparaissent
 
 ## Diagramme cas d'usage
-![calendrier-usage drawio](https://user-images.githubusercontent.com/90103156/189530269-a3ce9818-99bf-46fc-8819-58ed8f5ffbca.png)
+![chat-usage drawio](https://user-images.githubusercontent.com/90103156/194928749-5ec8741b-a9b9-4f11-8e01-0401f0645480.png)
+
