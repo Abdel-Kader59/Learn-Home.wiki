@@ -77,6 +77,7 @@ Quand je remplis correctement les champs et que je clique sur le bouton de confi
 Alors je vois sur mon écrans que mon changement de mot de passe a bien été pris en compte, et je suis de retour sur la page de connexion.
 
 ## Diagramme cas d'usage
-![calendrier-usage drawio](https://user-images.githubusercontent.com/90103156/189530767-e0f264e1-7dc3-46d4-9244-82be6462eb9b.png)
+![connection-usage drawio](https://user-images.githubusercontent.com/90103156/194928834-0528aff1-fe1a-418b-8c00-9426545955eb.png)
+
 
 
